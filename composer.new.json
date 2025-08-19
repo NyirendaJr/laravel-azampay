@@ -1,0 +1,44 @@
+{
+  "name": "thelabdev/laravel-azampay",
+  "description": "Laravel AzamPay SDK: token generation, MNO & bank checkout, partners, webhook callbacks.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "TheLabDev",
+      "email": "hello@thelabdev.example"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^11.0",
+    "illuminate/http": "^11.0",
+    "illuminate/events": "^11.0",
+    "guzzlehttp/guzzle": "^7.9"
+  },
+  "require-dev": {
+    "pestphp/pest": "^3.8",
+    "phpunit/phpunit": "^11.5",
+    "orchestra/testbench": "^9.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TheLabDev\\AzamPay\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "TheLabDev\\AzamPay\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": ["TheLabDev\\AzamPay\\AzamPayServiceProvider"],
+      "aliases": {
+        "AzamPay": "TheLabDev\\AzamPay\\Facades\\AzamPay"
+      }
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
